@@ -47,16 +47,8 @@ let selectedLength = 'до лопаток';
 function updateCalcLink() {
   if (!calcPreview || !calcSubmit) return;
 
-  const isTraining = selectedService === 'Обучение / сертификат';
-  if (isTraining) {
-    calcPreview.innerHTML = `Запрос: <strong>${selectedService}</strong>`;
-  } else {
-    calcPreview.innerHTML = `Запрос: <strong>${selectedService}</strong>, длина — <strong>${selectedLength}</strong>`;
-  }
-
-  const text = isTraining
-    ? `Здравствуйте, Ольга! Интересует ${selectedService.toLowerCase()}. Подскажите, пожалуйста, подробности.`
-    : `Здравствуйте, Ольга! Хочу узнать стоимость: услуга — ${selectedService}, текущая длина волос — ${selectedLength}.`;
+  calcPreview.innerHTML = `Запрос: <strong>${selectedService}</strong>, длина — <strong>${selectedLength}</strong>`;
+  const text = `Здравствуйте, Ольга! Хочу узнать стоимость: услуга — ${selectedService}, текущая длина волос — ${selectedLength}.`;
 
   calcSubmit.href = `viber://chat?number=%2B375333995432&draft=${encodeURIComponent(text)}`;
 }
