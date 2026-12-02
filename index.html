@@ -182,30 +182,57 @@
         <div class="section-head reveal">
           <p class="kicker">Портфолио</p>
           <h2>Мои работы</h2>
-          <p class="section-sub">Больше работ и видео «до/после» - в моём <a href="https://www.instagram.com/olga_keratin_afrokosy/" target="_blank" rel="noopener">Instagram</a>.</p>
+          <p class="section-sub">Нажмите на фото, чтобы рассмотреть ближе. Ещё больше работ и видео «до/после» - в моём <a href="https://www.instagram.com/olga_keratin_afrokosy/" target="_blank" rel="noopener">Instagram</a>.</p>
         </div>
-        <div class="works-grid">
-          <figure class="work-tile reveal">
+        <div class="works-filters reveal" id="works-filters">
+          <button type="button" class="chip active" data-filter="all">Все работы</button>
+          <button type="button" class="chip" data-filter="keratin">Кератин и ботокс</button>
+          <button type="button" class="chip" data-filter="color">Окрашивание</button>
+          <button type="button" class="chip" data-filter="afro">Афрокосы и кудри</button>
+          <button type="button" class="chip" data-filter="ext">Наращивание</button>
+        </div>
+        <div class="works-grid" id="works-grid">
+          <figure class="work-tile reveal" data-category="ext">
             <img src="images/ig/work-06.webp" alt="Наращивание волос: до и после" loading="lazy">
             <figcaption>Наращивание · до / после</figcaption>
           </figure>
-          <figure class="work-tile reveal">
+          <figure class="work-tile reveal" data-category="keratin">
+            <img src="images/ig/work-15.jpg" alt="Кератиновое выпрямление и реконструкция: до и после" loading="lazy">
+            <figcaption>Кератин и блеск · до / после</figcaption>
+          </figure>
+          <figure class="work-tile reveal" data-category="color">
             <img src="images/ig/work-02.webp" alt="Окрашивание в блонд: до и после" loading="lazy">
             <figcaption>Окрашивание блонд · до / после</figcaption>
           </figure>
-          <figure class="work-tile reveal">
+          <figure class="work-tile reveal" data-category="keratin">
+            <img src="images/ig/work-14.jpg" alt="Выпрямление вьющихся волос: до и после" loading="lazy">
+            <figcaption>Выпрямление кудрей · до / после</figcaption>
+          </figure>
+          <figure class="work-tile reveal" data-category="afro">
+            <img src="images/ig/work-17.jpg" alt="Объёмные светлые афрокудри" loading="lazy">
+            <figcaption>Афрокудри · блонд</figcaption>
+          </figure>
+          <figure class="work-tile reveal" data-category="color">
+            <img src="images/ig/work-13.jpg" alt="Сложное окрашивание блонд: до и после" loading="lazy">
+            <figcaption>Сложный блонд · до / после</figcaption>
+          </figure>
+          <figure class="work-tile reveal" data-category="keratin">
+            <img src="images/ig/work-16.jpg" alt="Ботокс и разглаживание волос: до и после" loading="lazy">
+            <figcaption>Ботокс и гладкость · до / после</figcaption>
+          </figure>
+          <figure class="work-tile reveal" data-category="keratin">
             <img src="images/ig/work-07.jpg" alt="Кератиновое выпрямление блонда" loading="lazy">
             <figcaption>Кератин · гладкий блонд</figcaption>
           </figure>
-          <figure class="work-tile reveal">
+          <figure class="work-tile reveal" data-category="afro">
             <img src="images/ig/work-03.webp" alt="Афрокосички разных цветов" loading="lazy">
             <figcaption>Афрокосы</figcaption>
           </figure>
-          <figure class="work-tile reveal">
+          <figure class="work-tile reveal" data-category="afro">
             <img src="images/ig/work-11.webp" alt="Серебристые афрокудри" loading="lazy">
             <figcaption>Афрокудри · серебро</figcaption>
           </figure>
-          <figure class="work-tile reveal">
+          <figure class="work-tile reveal" data-category="afro">
             <img src="images/ig/work-12.webp" alt="Яркие афрокосички у детей" loading="lazy">
             <figcaption>Афрокосы для детей</figcaption>
           </figure>
@@ -365,8 +392,7 @@
     <div class="container footer-inner">
       <div class="footer-info">
         <p>© <span id="year">2026</span> Ольга · наращивание и окрашивание волос · г. Глубокое, ул. Суворова, 28</p>
-        <!-- Когда Ольга пришлёт ФИО и УНП, можно вписать сюда, например: Плательщик налога на профессиональный доход Иванова О. И., УНП 000000000 -->
-        <p class="footer-legal">Официальная самозанятость (плательщик налога на профессиональный доход) · Режим работы: Пн–Сб 10:00–20:00</p>
+        <p class="footer-legal">Николаева Ольга Сергеевна · Плательщик налога на профессиональный доход (НПД), УНП CE5630895 · Режим работы: Пн–Сб 10:00–20:00</p>
       </div>
       <div class="footer-links">
         <a href="https://www.instagram.com/olga_keratin_afrokosy/" target="_blank" rel="noopener">Instagram</a>

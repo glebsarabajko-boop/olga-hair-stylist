@@ -360,10 +360,21 @@ h1 em {
 }
 
 /* ═══ Работы ═══ */
+.works-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
 .works-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 22px;
+}
+
+.work-tile.hidden {
+  display: none;
 }
 
 .work-tile {

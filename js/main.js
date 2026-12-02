@@ -35,6 +35,25 @@ document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 // Текущий год в подвале
 document.getElementById('year').textContent = new Date().getFullYear();
 
+// Фильтр работ в портфолио
+const worksFilters = document.getElementById('works-filters');
+const workTiles = document.querySelectorAll('#works-grid .work-tile');
+
+if (worksFilters) {
+  worksFilters.addEventListener('click', (e) => {
+    const btn = e.target.closest('.chip');
+    if (!btn) return;
+    const filter = btn.dataset.filter;
+
+    worksFilters.querySelectorAll('.chip').forEach((b) => b.classList.toggle('active', b === btn));
+
+    workTiles.forEach((tile) => {
+      const match = filter === 'all' || tile.dataset.category === filter;
+      tile.classList.toggle('hidden', !match);
+    });
+  });
+}
+
 // Быстрый подбор услуги и длины для запроса стоимости в Viber
 const serviceChips = document.getElementById('calc-service');
 const lengthChips = document.getElementById('calc-length');
